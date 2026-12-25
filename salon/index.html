@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>아뜰리에 봄 — 미용실 · 네일샵 (가상 데모 템플릿)</title>
+<meta name="description" content="봄처럼 가볍고 오래가는 스타일. 1:1 상담 예약제 미용실 · 네일샵 원페이지 홈페이지 템플릿(가상 데모)입니다.">
+<meta name="theme-color" content="#fcf8f3">
+<meta property="og:title" content="아뜰리에 봄 — 미용실 · 네일샵 (가상 데모)">
+<meta property="og:description" content="컷 · 펌 · 염색 · 클리닉 · 네일. 예약제로 차분하게 진행하는 미용실 원페이지 홈페이지 템플릿 데모.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<a class="sc-back" href="../index.html" aria-label="쇼케이스 목록으로 돌아가기">&larr; 목록</a>
+
+
+<!-- ───────── Icon sprite (inline · 외부 의존성 없음) ───────── -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-flower" viewBox="0 0 24 24">
+    <path d="M12 12C10.3 9.8 10.3 6.8 12 4.4c1.7 2.4 1.7 5.4 0 7.6Z"/>
+    <path d="M12 12C10.3 9.8 10.3 6.8 12 4.4c1.7 2.4 1.7 5.4 0 7.6Z" transform="rotate(72 12 12)"/>
+    <path d="M12 12C10.3 9.8 10.3 6.8 12 4.4c1.7 2.4 1.7 5.4 0 7.6Z" transform="rotate(144 12 12)"/>
+    <path d="M12 12C10.3 9.8 10.3 6.8 12 4.4c1.7 2.4 1.7 5.4 0 7.6Z" transform="rotate(216 12 12)"/>
+    <path d="M12 12C10.3 9.8 10.3 6.8 12 4.4c1.7 2.4 1.7 5.4 0 7.6Z" transform="rotate(288 12 12)"/>
+    <circle cx="12" cy="12" r="1.5"/>
+  </symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6.5" r="2.6"/><circle cx="6" cy="17.5" r="2.6"/><path d="M8.2 7.9 20 17M8.2 16.1 20 7"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M11 3.5l1.9 5.2 5.1 1.8-5.1 1.8L11 17.6l-1.9-5.3L4 10.5l5.1-1.8L11 3.5Z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 1 9-4 14-12 14"/><path d="M5 19c3-4 6-6 10-8"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.5A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.5C19 15.6 12 20 12 20Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.5L10 8l-2.2 1.6a12 12 0 0 0 6.6 6.6L16 14l4.5 1.5V19a2 2 0 0 1-2 2A15.5 15.5 0 0 1 3 5.5a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 4.5h14A2.5 2.5 0 0 1 21.5 7v6.5A2.5 2.5 0 0 1 19 16h-6.2L8 20.5V16H5a2.5 2.5 0 0 1-2.5-2.5V7A2.5 2.5 0 0 1 5 4.5Z"/><path d="M8 9.2h8M8 12.2h5"/></symbol>
+  <symbol id="i-naver" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M9.2 16.2V7.8l5.6 8.4V7.8"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 14.6 2.1 2.1 3.9-4.2"/></symbol>
+  <symbol id="i-parking" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M9.5 17V7h3.2a3.2 3.2 0 0 1 0 6.4H9.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></symbol>
+  <symbol id="i-chev-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.2M12 7.8v.4"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 19V8a1.5 1.5 0 0 1 1.5-1.5H10"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<!-- ───────── 가상 데모 안내 띠 ───────── -->
+<div class="demo-ribbon" role="note">
+  <div class="container demo-ribbon-inner">
+    <span class="demo-ribbon-badge" data-bind="demoNotice.badge">DEMO</span>
+    <p data-bind="demoNotice.text">가상 데모 페이지입니다.</p>
+  </div>
+</div>
+
+<!-- ───────── Header ───────── -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="아뜰리에 봄 — 맨 위로">
+      <span class="brand-mark"><svg class="icon"><use href="#i-flower"/></svg></span>
+      <span class="brand-text">
+        <strong data-bind="brand.name">아뜰리에 봄</strong>
+        <small data-bind="brand.nameEn">ATELIER BOM</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="primary-nav" aria-label="주 메뉴"></nav>
+
+    <a class="btn btn-primary btn-sm header-cta" href="#booking">
+      <svg class="icon"><use href="#i-calendar"/></svg><span>예약 문의</span>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="메뉴 열기">
+      <svg class="icon icon-open"><use href="#i-menu"/></svg>
+      <svg class="icon icon-close"><use href="#i-close"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ───────── Hero (풀블리드 실사 배경 + 간결한 카피) ───────── -->
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="hero-media" aria-hidden="true">
+    <img id="hero-image" src="assets/hero-salon.jpg" alt="" width="1344" height="756" fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-dot"></span><span data-bind="brand.eyebrow">가상 데모 · 헤어 &amp; 네일 살롱</span></p>
+      <h1 class="hero-title" id="hero-title" data-bind="brand.name">아뜰리에 봄</h1>
+      <p class="hero-en" data-bind="brand.nameEn">ATELIER BOM</p>
+      <p class="hero-tagline" data-bind="brand.tagline">봄처럼 가볍고, 오래가는 스타일.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" id="hero-cta-primary" href="#booking">
+          <svg class="icon"><use href="#i-calendar"/></svg><span data-bind="hero.ctaPrimary.label">예약 문의</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" id="hero-cta-secondary" href="#services">
+          <span data-bind="hero.ctaSecondary.label">가격표 보기</span><svg class="icon"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+      <div class="status-card" id="hero-status-chip">
+        <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span id="hero-status-label">영업 중</span></span>
+        <span class="status-detail" id="hero-status-detail"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container hero-foot">
+    <dl class="hero-stats" id="hero-stats"></dl>
+  </div>
+</section>
+
+<!-- ───────── 약속 3가지 ───────── -->
+<section class="promise" aria-label="아뜰리에 봄의 약속">
+  <div class="container">
+    <ul class="promise-list" id="highlights"></ul>
+  </div>
+</section>
+
+<!-- ───────── 시술 메뉴 & 가격표 ───────── -->
+<section class="section" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow"><span class="eyebrow-dot"></span><span data-bind="services.eyebrow">SERVICE &amp; PRICE</span></p>
+      <h2 class="section-title" id="services-title" data-bind="services.title">시술 메뉴 &amp; 가격표</h2>
+      <p class="section-desc" data-bind="services.desc"></p>
+    </div>
+
+    <div class="tabs" id="service-tabs" role="tablist" aria-label="시술 카테고리"></div>
+    <div class="price-panel" id="service-panel" role="tabpanel" tabindex="0">
+      <div class="price-grid" id="service-list"></div>
+    </div>
+    <p class="section-note"><svg class="icon"><use href="#i-info"/></svg><span data-bind="services.note"></span></p>
+  </div>
+</section>
+
+<!-- ───────── 스타일 갤러리 ───────── -->
+<section class="section section-tint" id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="section-head section-head-row">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span><span data-bind="gallery.eyebrow">STYLE GALLERY</span></p>
+        <h2 class="section-title" id="gallery-title" data-bind="gallery.title">아뜰리에 봄의 스타일</h2>
+        <p class="section-desc" data-bind="gallery.desc"></p>
+      </div>
+      <p class="gallery-hint"><svg class="icon"><use href="#i-sparkle"/></svg><span data-bind="gallery.hint">카드를 누르면 크게 볼 수 있습니다</span></p>
+    </div>
+    <div class="gallery-grid" id="gallery-grid"></div>
+  </div>
+</section>
+
+<!-- ───────── 디자이너 ───────── -->
+<section class="section" id="designers" aria-labelledby="designers-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow"><span class="eyebrow-dot"></span><span data-bind="designers.eyebrow">DESIGNERS</span></p>
+      <h2 class="section-title" id="designers-title" data-bind="designers.title">함께하는 디자이너</h2>
+      <p class="section-desc" data-bind="designers.desc"></p>
+    </div>
+    <div class="designer-grid" id="designer-grid"></div>
+  </div>
+</section>
+
+<!-- ───────── 예약 & 채널 ───────── -->
+<section class="booking" id="booking" aria-labelledby="booking-title">
+  <div class="container">
+    <div class="booking-card">
+      <div class="booking-copy">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span><span data-bind="booking.eyebrow">RESERVATION</span></p>
+        <h2 class="section-title" id="booking-title" data-bind="booking.title">예약 &amp; 채널</h2>
+        <p class="section-desc" data-bind="booking.desc"></p>
+      </div>
+      <div class="booking-buttons" id="booking-buttons"></div>
+      <p class="booking-note" data-bind="booking.note"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 영업시간 · 오시는 길 ───────── -->
+<section class="section section-tint" id="visit" aria-labelledby="visit-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow"><span class="eyebrow-dot"></span><span data-bind="visit.eyebrow">VISIT</span></p>
+      <h2 class="section-title" id="visit-title" data-bind="visit.title">오시는 길</h2>
+      <p class="section-desc" data-bind="visit.desc"></p>
+    </div>
+
+    <div class="visit-grid">
+      <div class="visit-info">
+        <div class="visit-card">
+          <div class="visit-card-head">
+            <h3 data-bind="visit.hoursTitle">영업 시간</h3>
+            <span class="status-pill" id="status-pill"><span class="status-dot" aria-hidden="true"></span><span id="status-label">영업 중</span></span>
+          </div>
+          <p class="status-detail" id="status-detail"></p>
+          <table class="hours-table" id="hours-table">
+            <caption class="sr-only">요일별 영업 시간</caption>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div class="visit-card">
+          <h3 data-bind="visit.factsTitle">알아두실 점</h3>
+          <ul class="fact-list" id="visit-facts"></ul>
+        </div>
+      </div>
+
+      <div class="visit-side">
+        <div class="visit-card address-card">
+          <span class="address-icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+          <div class="address-body">
+            <h3>주소</h3>
+            <p class="address-text" id="address-text">충북 진천군 진천읍 성석로 24, 봄빌딩 2층</p>
+            <p class="address-note" data-bind="visit.addressNote"></p>
+          </div>
+          <button class="btn btn-outline btn-sm" id="copy-address" type="button">
+            <svg class="icon"><use href="#i-copy"/></svg><span data-bind="visit.copyLabel">주소 복사</span>
+          </button>
+        </div>
+
+        <div class="map-card">
+          <img id="map-image" src="assets/map.svg" alt="오시는 길 약도 (예시)" width="900" height="560" loading="lazy">
+          <div class="map-actions">
+            <a class="btn btn-primary btn-sm" id="link-map" href="#" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-pin"/></svg><span data-bind="visit.mapButton">네이버 지도에서 보기</span>
+            </a>
+            <a class="btn btn-ghost btn-sm" id="link-phone" href="#">
+              <svg class="icon"><use href="#i-phone"/></svg><span>전화하기</span>
+            </a>
+          </div>
+          <p class="map-hint" data-bind="visit.mapHint"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 가상 데모 안내 배너 ───────── -->
+<section class="demo-banner" aria-labelledby="demo-banner-title">
+  <div class="container">
+    <div class="demo-banner-card">
+      <span class="demo-banner-badge"><svg class="icon"><use href="#i-info"/></svg></span>
+      <div class="demo-banner-text">
+        <h2 id="demo-banner-title" data-bind="demoNotice.title">이 페이지는 가상 데모입니다</h2>
+        <p data-bind="demoNotice.body"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ───────── Footer ───────── -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark"><svg class="icon"><use href="#i-flower"/></svg></span>
+      <div>
+        <strong data-bind="brand.name">아뜰리에 봄</strong>
+        <p data-bind="brand.tagline">봄처럼 가볍고, 오래가는 스타일.</p>
+      </div>
+    </div>
+    <nav class="footer-nav" id="footer-nav" aria-label="하단 메뉴"></nav>
+    <div class="footer-meta">
+      <p data-bind="footer.note"></p>
+      <p class="footer-credit">© <span id="year">2026</span> <span data-bind="brand.name"></span> · <span data-bind="footer.credit"></span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ───────── 라이트박스 ───────── -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+  <div class="lightbox-backdrop" data-lightbox-close></div>
+  <div class="lightbox-panel" role="document">
+    <button class="lightbox-close" type="button" data-lightbox-close aria-label="닫기">
+      <svg class="icon"><use href="#i-close"/></svg>
+    </button>
+    <figure class="lightbox-media">
+      <img id="lightbox-image" alt="">
+    </figure>
+    <div class="lightbox-info">
+      <div class="lightbox-top">
+        <span class="tag-chip" id="lightbox-tag">헤어</span>
+        <span class="lightbox-count" id="lightbox-count">1 / 8</span>
+      </div>
+      <h2 class="lightbox-title" id="lightbox-title">스타일 이름</h2>
+      <p class="lightbox-sub" id="lightbox-sub"></p>
+      <p class="lightbox-desc" id="lightbox-desc"></p>
+      <ul class="chip-list" id="lightbox-tags"></ul>
+      <div class="lightbox-nav">
+        <button class="icon-btn" id="lightbox-prev" type="button" aria-label="이전 스타일"><svg class="icon"><use href="#i-chev-left"/></svg></button>
+        <button class="icon-btn" id="lightbox-next" type="button" aria-label="다음 스타일"><svg class="icon"><use href="#i-chev-right"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="to-top" type="button" aria-label="맨 위로">
+  <svg class="icon"><use href="#i-arrow-up"/></svg>
+</button>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
