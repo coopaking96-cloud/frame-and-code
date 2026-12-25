@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Prism Fold — 프리즘 면 분할 추상화">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111218"/><stop offset="1" stop-color="#1b1d28"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd0a1"/><stop offset="1" stop-color="#ff6f91"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9f8cff"/><stop offset="1" stop-color="#4a3bd1"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe29a"/><stop offset="1" stop-color="#e6a23c"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ef2d0"/><stop offset="1" stop-color="#2c9b8f"/>
+    </linearGradient>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a3f5e"/><stop offset="1" stop-color="#191b2a"/>
+    </linearGradient>
+    <filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="60"/></filter>
+    
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="57" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.22"/>
+  </filter>
+  <radialGradient id="vig" cx="50%" cy="45%" r="75%">
+    <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".45"/>
+  </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="560" cy="240" r="180" fill="#ff9f7a" opacity=".35" filter="url(#gl)"/>
+  <circle cx="220" cy="760" r="200" fill="#7c6cff" opacity=".35" filter="url(#gl)"/>
+  <!-- folded prism planes -->
+  <g stroke="#f4f1ea" stroke-opacity=".35" stroke-width="1.2">
+    <polygon points="210,170 600,120 520,480 160,430" fill="url(#g1)" opacity=".92"/>
+    <polygon points="600,120 660,420 520,480" fill="url(#g3)" opacity=".9"/>
+    <polygon points="160,430 520,480 420,820 120,700" fill="url(#g2)" opacity=".9"/>
+    <polygon points="520,480 660,420 700,760 420,820" fill="url(#g5)"/>
+    <polygon points="120,700 420,820 330,920 100,860" fill="url(#g4)" opacity=".85"/>
+    <polygon points="420,820 700,760 690,880 440,930" fill="url(#g3)" opacity=".7"/>
+    <polygon points="210,170 160,430 120,700" fill="#fff" opacity=".08"/>
+  </g>
+  <g stroke="#f4f1ea" stroke-opacity=".5" stroke-width="1">
+    <line x1="210" y1="170" x2="520" y2="480"/><line x1="160" y1="430" x2="660" y2="420"/>
+    <line x1="520" y1="480" x2="420" y2="820"/><line x1="600" y1="120" x2="520" y2="480"/>
+    <line x1="520" y1="480" x2="700" y2="760"/>
+  </g>
+  <rect width="800" height="1000" fill="url(#vig)"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".5"/>
+</svg>

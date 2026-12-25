@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Solar Bloom — 태양빛 확산 추상화">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1009"/><stop offset=".6" stop-color="#3a1f12"/><stop offset="1" stop-color="#120a06"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fffbe6"/><stop offset=".35" stop-color="#ffd27a"/><stop offset=".75" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ff5d2e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffb45e" stop-opacity=".55"/><stop offset="1" stop-color="#ffb45e" stop-opacity="0"/>
+    </radialGradient>
+    
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="23" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.22"/>
+  </filter>
+  <radialGradient id="vig" cx="50%" cy="45%" r="75%">
+    <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".45"/>
+  </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="430" r="400" fill="url(#halo)"/>
+  <circle cx="400" cy="430" r="170" fill="url(#sun)"/>
+  <g fill="none" stroke="#ffcf94">
+    <circle cx="400" cy="430" r="220" stroke-width="2" opacity=".55"/>
+    <circle cx="400" cy="430" r="286" stroke-width="1.5" opacity=".38" stroke-dasharray="2 12"/>
+    <circle cx="400" cy="430" r="356" stroke-width="1.5" opacity=".25"/>
+    <circle cx="400" cy="430" r="430" stroke-width="1" opacity=".16" stroke-dasharray="1 18"/>
+  </g>
+  <g stroke="#ffd9a3" stroke-width="2" opacity=".4" stroke-linecap="round">
+    <line x1="400" y1="40" x2="400" y2="110"/><line x1="400" y1="750" x2="400" y2="820"/>
+    <line x1="20" y1="430" x2="90" y2="430"/><line x1="710" y1="430" x2="780" y2="430"/>
+    <line x1="140" y1="170" x2="188" y2="218"/><line x1="612" y1="642" x2="660" y2="690"/>
+    <line x1="660" y1="170" x2="612" y2="218"/><line x1="188" y1="642" x2="140" y2="690"/>
+  </g>
+  <!-- horizon -->
+  <rect x="0" y="760" width="800" height="240" fill="#0b0603" opacity=".72"/>
+  <g stroke="#ffb45e" opacity=".5">
+    <line x1="60" y1="790" x2="340" y2="790" stroke-width="2"/>
+    <line x1="460" y1="790" x2="740" y2="790" stroke-width="2"/>
+    <line x1="120" y1="822" x2="360" y2="822" stroke-width="1.5" opacity=".7"/>
+    <line x1="440" y1="822" x2="680" y2="822" stroke-width="1.5" opacity=".7"/>
+  </g>
+  <rect width="800" height="1000" fill="url(#vig)"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".5"/>
+</svg>

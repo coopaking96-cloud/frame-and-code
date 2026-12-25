@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ember Veil — 불씨 안개 추상화">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0705"/><stop offset=".6" stop-color="#24100a"/><stop offset="1" stop-color="#0a0504"/>
+    </linearGradient>
+    <radialGradient id="em" cx="50%" cy="60%" r="50%">
+      <stop offset="0" stop-color="#ffe0a3"/><stop offset=".3" stop-color="#ff8a3d"/><stop offset=".65" stop-color="#c9351f" stop-opacity=".6"/><stop offset="1" stop-color="#c9351f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="34"/></filter>
+    
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="97" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.22"/>
+  </filter>
+  <radialGradient id="vig" cx="50%" cy="45%" r="75%">
+    <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".45"/>
+  </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="400" cy="620" rx="360" ry="300" fill="url(#em)" filter="url(#bl)"/>
+  <g filter="url(#bl)" fill="#ff7a3d" opacity=".5">
+    <ellipse cx="250" cy="560" rx="130" ry="60" transform="rotate(-20 250 560)"/>
+    <ellipse cx="560" cy="520" rx="120" ry="52" transform="rotate(18 560 520)"/>
+    <ellipse cx="400" cy="760" rx="200" ry="70"/>
+  </g>
+  <g fill="#ffd9a3">
+    <circle cx="240" cy="360" r="3" opacity=".8"/><circle cx="330" cy="240" r="2" opacity=".7"/>
+    <circle cx="520" cy="300" r="2.6" opacity=".75"/><circle cx="610" cy="420" r="1.8" opacity=".6"/>
+    <circle cx="420" cy="150" r="1.6" opacity=".6"/><circle cx="160" cy="500" r="2" opacity=".6"/>
+    <circle cx="690" cy="620" r="2.2" opacity=".55"/><circle cx="380" cy="440" r="1.6" opacity=".6"/>
+  </g>
+  <rect width="800" height="1000" fill="url(#vig)"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".5"/>
+</svg>

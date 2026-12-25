@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Aurora Veil — 오로라 빛 리본 추상화">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080a17"/><stop offset="1" stop-color="#161d3a"/>
+    </linearGradient>
+    <linearGradient id="r1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff8f6b" stop-opacity="0"/><stop offset=".35" stop-color="#ff8f6b"/><stop offset=".7" stop-color="#ff5fa2"/><stop offset="1" stop-color="#8a7dff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="r2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#45d4ff" stop-opacity="0"/><stop offset=".5" stop-color="#45d4ff"/><stop offset="1" stop-color="#8a7dff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="r3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd98a" stop-opacity="0"/><stop offset=".6" stop-color="#ffb47a" stop-opacity=".9"/><stop offset="1" stop-color="#ff7aa8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="46"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+    
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="11" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.22"/>
+  </filter>
+  <radialGradient id="vig" cx="50%" cy="45%" r="75%">
+    <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".45"/>
+  </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round" filter="url(#soft)">
+    <path d="M-80 640C140 420 300 760 520 500s300-260 420-120" stroke="url(#r1)" stroke-width="170" opacity=".85"/>
+    <path d="M-60 820C220 620 360 900 560 660s280-200 360-60" stroke="url(#r2)" stroke-width="130" opacity=".7"/>
+    <path d="M-40 420C160 260 360 560 560 340s260-150 320-60" stroke="url(#r3)" stroke-width="80" opacity=".6"/>
+  </g>
+  <g fill="none" stroke-linecap="round" filter="url(#soft2)">
+    <path d="M-80 640C140 420 300 760 520 500s300-260 420-120" stroke="#fff" stroke-width="3" opacity=".55"/>
+    <path d="M-60 820C220 620 360 900 560 660s280-200 360-60" stroke="#dff6ff" stroke-width="2" opacity=".45"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="150" cy="180" r="2.4" opacity=".8"/><circle cx="640" cy="140" r="1.8" opacity=".7"/>
+    <circle cx="520" cy="220" r="1.4" opacity=".6"/><circle cx="700" cy="330" r="2.2" opacity=".55"/>
+    <circle cx="240" cy="90" r="1.5" opacity=".6"/><circle cx="90" cy="330" r="1.6" opacity=".5"/>
+  </g>
+  <rect width="800" height="1000" fill="url(#vig)"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".5"/>
+</svg>

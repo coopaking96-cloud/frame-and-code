@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Glass Tide — 유리빛 물결 추상화">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05161b"/><stop offset=".55" stop-color="#0c3038"/><stop offset="1" stop-color="#05191f"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9df3ff" stop-opacity=".85"/><stop offset="1" stop-color="#1b8aa0" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9fbff" stop-opacity=".55"/><stop offset="1" stop-color="#2bb3c4" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="w3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#63e0d6" stop-opacity=".4"/><stop offset="1" stop-color="#0e5f6e" stop-opacity=".1"/>
+    </linearGradient>
+    <filter id="bl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
+    
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="31" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.22"/>
+  </filter>
+  <radialGradient id="vig" cx="50%" cy="45%" r="75%">
+    <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".45"/>
+  </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="560" cy="190" r="110" fill="#c8fbff" opacity=".22" filter="url(#bl)"/>
+  <g filter="url(#bl)">
+    <path d="M0 480C160 380 260 560 420 470s240-60 380 10v520H0Z" fill="url(#w1)" opacity=".55"/>
+    <path d="M0 620C180 540 300 690 460 610s220-40 340 20v370H0Z" fill="url(#w3)" opacity=".8"/>
+    <path d="M0 760C160 700 300 830 470 760s230-30 330 30v210H0Z" fill="url(#w2)" opacity=".7"/>
+  </g>
+  <g fill="none" stroke="#d9fbff" stroke-linecap="round" opacity=".5">
+    <path d="M0 480C160 380 260 560 420 470s240-60 380 10" stroke-width="2.4"/>
+    <path d="M0 620C180 540 300 690 460 610s220-40 340 20" stroke-width="1.6" opacity=".7"/>
+    <path d="M0 760C160 700 300 830 470 760s230-30 330 30" stroke-width="1.6" opacity=".6"/>
+  </g>
+  <!-- caustic shapes -->
+  <g fill="none" stroke="#9df3ff" stroke-width="1.6" opacity=".4">
+    <ellipse cx="230" cy="330" rx="120" ry="40" transform="rotate(-14 230 330)"/>
+    <ellipse cx="600" cy="380" rx="86" ry="30" transform="rotate(12 600 380)"/>
+    <ellipse cx="410" cy="250" rx="60" ry="20" transform="rotate(-6 410 250)"/>
+  </g>
+  <g fill="#e9feff">
+    <circle cx="180" cy="180" r="3" opacity=".7"/><circle cx="640" cy="300" r="2" opacity=".6"/>
+    <circle cx="340" cy="120" r="2.4" opacity=".5"/><circle cx="720" cy="120" r="1.8" opacity=".6"/>
+  </g>
+  <rect width="800" height="1000" fill="url(#vig)"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".45"/>
+</svg>

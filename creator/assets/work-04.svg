@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Nocturne No.3 — 달과 수평선 추상화">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070a1c"/><stop offset=".55" stop-color="#131a3d"/><stop offset="1" stop-color="#070a17"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="38%" cy="34%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#e6e0cd"/><stop offset="1" stop-color="#8f8bb0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#cfd6ff" stop-opacity=".45"/><stop offset="1" stop-color="#cfd6ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="refl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6e0cd" stop-opacity=".5"/><stop offset="1" stop-color="#e6e0cd" stop-opacity="0"/>
+    </linearGradient>
+    
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="43" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.22"/>
+  </filter>
+  <radialGradient id="vig" cx="50%" cy="45%" r="75%">
+    <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".45"/>
+  </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g fill="#fff">
+    <circle cx="110" cy="120" r="2" opacity=".7"/><circle cx="220" cy="70" r="1.4" opacity=".6"/>
+    <circle cx="650" cy="90" r="2.2" opacity=".7"/><circle cx="720" cy="220" r="1.4" opacity=".5"/>
+    <circle cx="140" cy="330" r="1.6" opacity=".5"/><circle cx="700" cy="380" r="1.8" opacity=".5"/>
+    <circle cx="60" cy="470" r="1.2" opacity=".5"/><circle cx="380" cy="150" r="1.2" opacity=".6"/>
+  </g>
+  <circle cx="470" cy="330" r="300" fill="url(#glow)"/>
+  <circle cx="470" cy="330" r="132" fill="url(#moon)"/>
+  <circle cx="430" cy="298" r="20" fill="#c9c3b3" opacity=".45"/>
+  <circle cx="510" cy="372" r="12" fill="#c9c3b3" opacity=".4"/>
+  <circle cx="506" cy="288" r="7" fill="#c9c3b3" opacity=".4"/>
+  <!-- horizon -->
+  <rect x="0" y="620" width="800" height="380" fill="#04060f" opacity=".85"/>
+  <path d="M0 620L160 560 300 612 430 540 560 606 680 566 800 620Z" fill="#0b1030"/>
+  <g stroke="#8f97d6" opacity=".45">
+    <line x1="0" y1="620" x2="800" y2="620" stroke-width="2"/>
+    <line x1="0" y1="654" x2="800" y2="654" stroke-width="1" opacity=".6"/>
+    <line x1="0" y1="692" x2="800" y2="692" stroke-width="1" opacity=".4"/>
+    <line x1="0" y1="736" x2="800" y2="736" stroke-width="1" opacity=".28"/>
+    <line x1="0" y1="788" x2="800" y2="788" stroke-width="1" opacity=".18"/>
+  </g>
+  <rect x="420" y="626" width="100" height="300" fill="url(#refl)" opacity=".6"/>
+  <rect width="800" height="1000" fill="url(#vig)"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".45"/>
+</svg>

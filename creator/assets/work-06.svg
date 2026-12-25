@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Soft Static — 하프톤 그라디언트 추상화">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2eee6"/><stop offset="1" stop-color="#e3dcd1"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="38%" cy="34%" r="75%">
+      <stop offset="0" stop-color="#ffd9a8"/><stop offset=".45" stop-color="#ff8a7a"/><stop offset=".8" stop-color="#8a6cff"/><stop offset="1" stop-color="#3a2f8f"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="2.6" fill="#1b1a1f"/>
+    </pattern>
+    <mask id="dm">
+      <rect width="800" height="1000" fill="#000"/>
+      <circle cx="400" cy="440" r="300" fill="#fff"/>
+      <circle cx="400" cy="440" r="300" fill="url(#dmGrad)"/>
+    </mask>
+    <radialGradient id="dmGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="61" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.22"/>
+  </filter>
+  <radialGradient id="vig" cx="50%" cy="45%" r="75%">
+    <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".45"/>
+  </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="440" r="252" fill="url(#orb)"/>
+  <g mask="url(#dm)" opacity=".85"><rect x="60" y="100" width="680" height="680" fill="url(#dots)"/></g>
+  <circle cx="620" cy="250" r="58" fill="none" stroke="#1b1a1f" stroke-width="3"/>
+  <circle cx="196" cy="690" r="34" fill="#1b1a1f"/>
+  <g stroke="#1b1a1f" stroke-width="3" fill="none">
+    <path d="M80 860h640"/><path d="M80 890h400"/>
+  </g>
+  <text x="80" y="948" font-family="Helvetica,Arial,sans-serif" font-size="26" letter-spacing="8" fill="#1b1a1f" opacity=".75">SOFT STATIC — 06</text>
+  <rect width="800" height="1000" filter="url(#grain)" opacity=".25"/>
+</svg>
