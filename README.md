@@ -29,12 +29,12 @@ python3 -m http.server 8000
 # http://localhost:8000/
 ```
 
-## GitHub Pages 배포 (승인 후)
+## GitHub Pages 배포 (완료)
 
-1. 새 저장소(예: `web-showcase`)를 만들고 이 폴더 내용을 그대로 올립니다. (폴더 자체가 아니라 **안의 내용**이 저장소 루트가 되게)
-2. 저장소 **Settings → Pages → Build and deployment** 에서 `Deploy from a branch` → `main` / `(root)` 선택 후 저장.
-3. 1~2분 뒤 `https://<아이디>.github.io/web-showcase/` 주소로 열립니다.
-   - 하위 데모는 `.../web-showcase/cafe/` 처럼 상대 경로로 연결됩니다.
+- 저장소: `https://github.com/coopaking96-cloud/frame-and-code` (공개 · `main` / `(root)`)
+- 라이브 주소: `https://coopaking96-cloud.github.io/frame-and-code/`
+  - 하위 데모: `.../frame-and-code/cafe/`, `/creator/`, `/salon/`, `/fitness/`, `/freelancer/`
+- 수정 후에는 이 폴더 내용을 `main` 브랜치 루트에 반영하면 1~2분 뒤 사이트에 반영됩니다. (`Settings → Pages` 는 `Deploy from a branch` → `main` / `(root)`)
 
 ## 문의처 수정
 
@@ -44,4 +44,4 @@ python3 -m http.server 8000
 ## 주의
 
 - `cafe/creator/salon/fitness/freelancer` 는 **가상의 업체 · 인물**로 만든 시연용 페이지입니다. 고객 납품 시에는 각 `js/config.js` 의 상호 · 가격 · 연락처와 `demoNotice` 문구를 실제 정보로 바꿔 주세요.
-- 외부 배포는 임상진 님 승인 후 진행합니다.
+- 브랜드 표기는 `FRAME & CODE` (서브: `프레임 앤 코드 · WEB DESIGN & SETUP`)입니다.
