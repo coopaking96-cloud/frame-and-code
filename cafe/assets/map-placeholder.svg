@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-label="약도 플레이스홀더">
+  <defs>
+    <linearGradient id="m" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3ebdd"/>
+      <stop offset="1" stop-color="#e7d8c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="url(#m)"/>
+  <g fill="#e2d1b9" opacity=".8">
+    <rect x="40" y="30" width="110" height="62" rx="6"/>
+    <rect x="180" y="24" width="86" height="70" rx="6"/>
+    <rect x="410" y="30" width="130" height="58" rx="6"/>
+    <rect x="60" y="210" width="120" height="72" rx="6"/>
+    <rect x="420" y="200" width="120" height="82" rx="6"/>
+    <rect x="250" y="230" width="86" height="54" rx="6"/>
+  </g>
+  <g fill="none" stroke="#fdf8f0" stroke-linecap="round">
+    <path d="M0 160C130 150 230 170 340 158s180-14 260-6" stroke-width="26"/>
+    <path d="M300 0c-6 80 8 190-4 320" stroke-width="18"/>
+    <path d="M0 270c130 8 200-40 420-26" stroke-width="10" opacity=".8"/>
+  </g>
+  <path d="M330 150c40-42 150-40 204 10" fill="none" stroke="#a9c7c0" stroke-width="12" stroke-linecap="round" opacity=".55"/>
+  <!-- pin -->
+  <g transform="translate(300 160)">
+    <ellipse cx="0" cy="12" rx="26" ry="9" fill="#2d211a" opacity=".18"/>
+    <path d="M0-56c-22 0-38 16-38 36 0 26 38 56 38 56s38-30 38-56c0-20-16-36-38-36Z" fill="#b98153"/>
+    <circle cx="0" cy="-20" r="14" fill="#fdf8f0"/>
+  </g>
+</svg>
