@@ -287,11 +287,23 @@ button { font: inherit; color: inherit; }
   padding: 24px 20px 22px; border-radius: var(--radius);
   border: 1px solid var(--dark-line); background: var(--dark-2);
 }
-.plan-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.plan-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; }
+.plan-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .plan-name { font-size: .76rem; font-weight: 700; letter-spacing: .18em; color: #e8a47c; }
-.plan-price { display: inline-flex; align-items: baseline; gap: 3px; }
-.plan-price strong { font-family: var(--serif); font-weight: 800; font-size: 2.05rem; line-height: 1; letter-spacing: -.02em; }
-.plan-price span { font-size: .8rem; color: rgba(242, 235, 221, .62); }
+.plan-sale {
+  display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px;
+  background: rgba(191, 90, 47, .24); color: #f3b992;
+  font-size: .62rem; font-weight: 700; letter-spacing: .04em; white-space: nowrap;
+}
+.plan-price { display: inline-flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+.plan-was {
+  font-size: .78rem; font-weight: 600; letter-spacing: 0; color: rgba(242, 235, 221, .62);
+  text-decoration: line-through; text-decoration-thickness: 1.5px; text-decoration-color: rgba(232, 164, 124, .9);
+  white-space: nowrap;
+}
+.plan-now { display: inline-flex; align-items: baseline; gap: 3px; }
+.plan-now strong { font-family: var(--serif); font-weight: 800; font-size: 2.05rem; line-height: 1; letter-spacing: -.02em; }
+.plan-now span { font-size: .8rem; color: rgba(242, 235, 221, .62); }
 .plan-desc { font-size: .86rem; line-height: 1.7; color: rgba(242, 235, 221, .7); }
 .plan-list { display: grid; gap: 8px; padding-top: 14px; border-top: 1px solid var(--dark-line); font-size: .85rem; line-height: 1.55; }
 .plan-list li { position: relative; padding-left: 18px; color: rgba(242, 235, 221, .86); }
@@ -302,7 +314,9 @@ button { font: inherit; color: inherit; }
 
 .plan-featured { background: var(--cream); color: var(--ink); border-color: transparent; box-shadow: 0 34px 60px -32px rgba(0, 0, 0, .7); }
 .plan-featured .plan-name { color: var(--accent-deep); }
-.plan-featured .plan-price span { color: var(--muted); }
+.plan-featured .plan-sale { background: var(--accent-soft); color: var(--accent-deep); }
+.plan-featured .plan-was { color: var(--muted); text-decoration-color: var(--accent); }
+.plan-featured .plan-now span { color: var(--muted); }
 .plan-featured .plan-desc { color: var(--muted); }
 .plan-featured .plan-list { border-top-color: var(--line); }
 .plan-featured .plan-list li { color: var(--ink-soft); }
@@ -315,6 +329,7 @@ button { font: inherit; color: inherit; }
   font-size: .68rem; font-weight: 700; letter-spacing: .1em;
 }
 .plan-foot { margin-top: 22px; font-size: .8rem; line-height: 1.8; color: rgba(242, 235, 221, .58); }
+.plan-foot strong { font-weight: 700; color: #ffd9bf; }
 
 /* ── 7b. 호스팅 · 관리 방식 ───────────────────────────────────────────── */
 .section-hosting { padding-bottom: 0; }
@@ -338,6 +353,19 @@ button { font: inherit; color: inherit; }
 .host-list li { position: relative; padding-left: 14px; }
 .host-list li::before { content: ""; position: absolute; left: 1px; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 .host-list code { font-family: var(--sans); font-size: .82rem; font-weight: 700; color: var(--ink); }
+
+.addons { margin-top: 30px; padding-top: 18px; border-top: 1.5px solid var(--ink); }
+.addons-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap; }
+.addons-title { font-family: var(--serif); font-weight: 800; font-size: 1.12rem; letter-spacing: -.02em; }
+.addons-note { font-size: .74rem; color: var(--muted); }
+.addons-list { display: grid; grid-template-columns: 1fr; margin-top: 10px; }
+.addons-list li {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+  padding: 11px 0; border-top: 1px dashed var(--line);
+  font-size: .88rem; color: var(--ink-soft);
+}
+.addons-list li:first-child { border-top: 0; }
+.addons-list strong { font-family: var(--serif); font-weight: 800; font-size: .98rem; color: var(--ink); white-space: nowrap; }
 
 /* ── 8. 진행 4단계 ───────────────────────────────────────────────────── */
 .steps { display: grid; grid-template-columns: 1fr; gap: 22px; }
@@ -397,6 +425,8 @@ html.js .reveal.is-in { opacity: 1; transform: none; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 26px; }
   .plans { gap: 18px; }
   .host-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .addons-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
+  .addons-list li:nth-child(2) { border-top: 0; }
   .footer-top { flex-direction: row; align-items: flex-end; justify-content: space-between; }
   .footer-note { font-size: .74rem; }
 }
