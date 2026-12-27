@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coopaking96-cloud.github.io/frame-and-code/sitemap.xml
